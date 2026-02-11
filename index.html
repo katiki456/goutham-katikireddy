@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goutham Katikireddy | Experience Skills Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <main class="shell">
+      <header class="hero reveal">
+        <p class="eyebrow">Experience Skills Website</p>
+        <h1>Goutham Katikireddy</h1>
+        <p class="subtitle">
+          A consolidated view of skills across Walmart, CVS Health, and American Express roles.
+        </p>
+
+        <div class="hero-stats">
+          <article>
+            <p class="stat-label">Total Skills</p>
+            <p id="total-skills" class="stat-value">0</p>
+          </article>
+          <article>
+            <p class="stat-label">Experience Span</p>
+            <p class="stat-value">10+ Years</p>
+          </article>
+          <article>
+            <p class="stat-label">Core Domains</p>
+            <p id="total-domains" class="stat-value">0</p>
+          </article>
+        </div>
+      </header>
+
+      <section class="toolbar reveal">
+        <label for="skill-search" class="toolbar-label">Find skill</label>
+        <input id="skill-search" type="search" placeholder="Search Python, Kubernetes, Terraform, AWS..." />
+        <button id="clear-filters" type="button">Reset Filters</button>
+      </section>
+
+      <section class="experience reveal">
+        <div class="section-head">
+          <h2>Experience Timeline</h2>
+          <p>Select a role to see skills used in that experience.</p>
+        </div>
+        <div id="experience-grid" class="experience-grid"></div>
+      </section>
+
+      <section class="skills reveal">
+        <div class="section-head">
+          <h2>Skills Atlas</h2>
+          <p id="skills-summary">Showing all extracted experience skills.</p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </section>
+
+      <section class="impact reveal">
+        <div class="section-head">
+          <h2>Impact Signals</h2>
+          <p>Quantified outcomes from experience statements in resume variants.</p>
+        </div>
+        <div id="impact-grid" class="impact-grid"></div>
+      </section>
+
+      <footer class="foot reveal">
+        <p>Source resumes scanned from: <code>/Volumes/Goutham/Resume/02112026</code></p>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
