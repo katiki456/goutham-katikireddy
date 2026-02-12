@@ -1,42 +1,47 @@
-<<<<<<< HEAD
-# gouthamkatikireddy.github.io
-Personal portfolio website showcasing projects, experience, and technical work
-=======
-# Experience Skills Website
+# Goutham Katikireddy | Portfolio and Skills Atlas
 
-## Location
-- `/Volumes/Goutham/Daily Activities/Day 1 - 01202026/Codex Projects/Tech Updates/output/skills_website/index.html`
+Personal website highlighting professional experience, technical skills, and impact metrics.
 
-## Files
-- `index.html` - page structure
-- `styles.css` - visual design and responsive layout
-- `script.js` - experience timeline, skill filters, search, and impact cards
+## Live Site
+- [https://katiki456.github.io](https://katiki456.github.io)
 
-## Open locally
-Option 1:
-- Open `index.html` directly in your browser.
+## Overview
+This project is a static website focused on:
+- Experience timeline by company and role
+- Searchable skill atlas grouped by technical domains
+- Impact metrics from resume achievements
 
-Option 2:
-- Run a local server from this folder:
-  - `python3 -m http.server 8080`
-  - Open `http://localhost:8080`
+## Tech Stack
+- HTML
+- CSS
+- Vanilla JavaScript
+- GitHub Pages (hosting)
 
-## Source resumes used
-- Resume variants from `/Volumes/Goutham/Resume/02112026` (primarily `.md` and `.docx` resume files).
+## Project Structure
+- `index.html` - Main page structure and sections
+- `styles.css` - Visual design, layout, responsive behavior
+- `script.js` - Skills data model, filters, and UI rendering
+- `.nojekyll` - Prevents Jekyll processing on GitHub Pages
 
-## Free hosting on GitHub Pages
-1. Create a **public** GitHub repository (example: `skills-website`).
-2. From this folder, run:
-   - `./deploy_github_pages.sh https://github.com/<username>/<repo>.git`
-3. In GitHub, go to:
-   - `Settings -> Pages`
-   - Source: `Deploy from a branch`
-   - Branch: `main`
-   - Folder: `/ (root)`
-4. Your site will be live at:
-   - `https://<username>.github.io/<repo>/`
+## Run Locally
+1. Open `index.html` directly in a browser.
+2. Or run a local server:
+   - `python3 -m http.server 8080`
+   - Open `http://localhost:8080`
 
-Notes:
-- This folder is set up as a standalone git repo for easy publishing.
-- `.nojekyll` is included to avoid Jekyll processing.
->>>>>>> 6cab958 (Initial skills website for GitHub Pages)
+## Publish and Deploy
+Use the automation script in this directory:
+
+```bash
+GITHUB_TOKEN="<token>" ./publish_public_repo.sh <github_username> <repo_name>
+```
+
+Then in GitHub:
+1. Open repository `Settings`.
+2. Go to `Pages`.
+3. Set source to `Deploy from a branch`.
+4. Select `main` branch and `/ (root)`.
+
+## Content Source
+Skills and experience were consolidated from resume variants located under:
+- `/Volumes/Goutham/Resume/02112026`
