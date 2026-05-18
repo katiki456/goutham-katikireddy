@@ -1,47 +1,71 @@
-# Goutham Katikireddy | Portfolio and Skills Atlas
+# Goutham Katikireddy — Portfolio Website
 
-Personal website highlighting professional experience, technical skills, and impact metrics.
+This repository hosts my personal portfolio website, built to showcase my infrastructure engineering experience, technical skills, project work, and professional background.
 
-## Live Site
-- [https://katiki456.github.io](https://katiki456.github.io)
+Live site:
+https://katiki456.github.io/goutham-katikireddy/
 
-## Overview
-This project is a static website focused on:
-- Experience timeline by company and role
-- Searchable skill atlas grouped by technical domains
-- Impact metrics from resume achievements
+## About
 
-## Tech Stack
-- HTML
-- CSS
-- Vanilla JavaScript
-- GitHub Pages (hosting)
+I am a Systems and Infrastructure Engineer with experience across enterprise virtualization, hybrid cloud, automation, and platform modernization. My work focuses on VMware Cloud Foundation, Nutanix, HCX migrations, NSX, Kubernetes, OpenShift, AWS, Azure, and infrastructure automation.
+
+This portfolio highlights my technical background, key projects, certifications, and professional experience.
+
+## Website Sections
+
+* Professional summary
+* Core technical skills
+* Infrastructure and cloud experience
+* Project highlights
+* Certifications
+* Contact links
+
+## Website Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+* GitHub Pages
+
+## Professional Technology Expertise
+
+- VMware vSphere, VMware Cloud Foundation, HCX, NSX
+- Nutanix AHV, Prism Central, Prism Element
+- Kubernetes, OpenShift, OpenShift Virtualization
+- AWS, Azure, Hybrid Cloud
+- Ansible, Terraform, PowerShell, Python
+- Aria Operations, Aria Automation, Splunk, Prometheus, Grafana
 
 ## Project Structure
-- `index.html` - Main page structure and sections
-- `styles.css` - Visual design, layout, responsive behavior
-- `script.js` - Skills data model, filters, and UI rendering
-- `.nojekyll` - Prevents Jekyll processing on GitHub Pages
 
-## Run Locally
-1. Open `index.html` directly in a browser.
-2. Or run a local server:
-   - `python3 -m http.server 8080`
-   - Open `http://localhost:8080`
-
-## Publish and Deploy
-Use the automation script in this directory:
-
-```bash
-GITHUB_TOKEN="<token>" ./publish_public_repo.sh <github_username> <repo_name>
+```text
+.
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+├── LICENSE
+└── assets/
 ```
 
-Then in GitHub:
-1. Open repository `Settings`.
-2. Go to `Pages`.
-3. Set source to `Deploy from a branch`.
-4. Select `main` branch and `/ (root)`.
+## Deployment
 
-## Content Source
-Skills and experience were consolidated from resume variants located under:
-- `/Volumes/Goutham/Resume/02112026`
+This website is hosted using GitHub Pages.
+
+Deployment source:
+
+```text
+Branch: main
+Folder: / root
+```
+
+After changes are committed to the `main` branch, GitHub Pages automatically redeploys the website.
+
+## Purpose
+
+The goal of this portfolio is to provide a simple, professional, and recruiter-friendly view of my technical background, including enterprise infrastructure, virtualization, cloud, automation, and modernization work.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/gouthamkatikireddy/
+GitHub: https://github.com/katiki456
