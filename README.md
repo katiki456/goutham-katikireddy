@@ -68,4 +68,5 @@ The goal of this portfolio is to provide a simple, professional, and recruiter-f
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/gouthamkatikireddy/
+
 GitHub: https://github.com/katiki456
